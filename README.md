@@ -57,9 +57,16 @@ Through this project, I practiced C++ programming, functions, structures, vector
 - Search for individual student records.
 - Add a menu-driven interface.
 
-  ## Program Output
+## Program Output
 
 Here is an example of the program running:
 
 ![Student Grade Calculator Output](grade-calculator.png) 
 ![Student Grade Calculator Output](grade-calculator2.png)
+
+
+## Video Demonstration
+
+Watch my project demo, where I explain and demonstrate the Student Grade Calculator.
+[Watch the Video on Loom](https://www.loom.com/share/f3eefc4005054eb4b52e9fa01f85ce54)
+
